@@ -31,3 +31,5 @@ eval "$(gnome-keyring-daemon --start)"
 export SSH_AUTH_SOCK
 ```
 
+The keyrings are stored in `~/.local/share/keyrings`  
+
