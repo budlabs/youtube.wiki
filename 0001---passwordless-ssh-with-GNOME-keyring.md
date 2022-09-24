@@ -3,7 +3,7 @@
 
 see also: https://wiki.archlinux.org/title/GNOME/Keyring
 
-Needed packages: `gnome-keyring`, `gcr3-ssh-askpass` (GTK3 version)  
+Needed packages: `gnome-keyring`, `gcr-ssh-agent`, `gcr3-ssh-askpass` (GTK3 version)  
 Optional: `seahorse` (GUI keyring manager)  
 
 Create an override for gnome-keyring-daemon.service, add `,ssh` to components:  
