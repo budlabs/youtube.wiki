@@ -6,7 +6,7 @@ see also:
 - https://rabexc.org/posts/pitfalls-of-ssh-agents
 - https://rabexc.org/posts/using-ssh-agent
 
-Needed packages: `gnome-keyring`, `gcr-ssh-agent`, `gcr3-ssh-askpass` (GTK3 version)  
+Needed packages: `gnome-keyring`, ~~`gcr-ssh-agent`~~ (arch wiki mentions this is needed, but it is not needed?, and messes up the saving of keys), `gcr3-ssh-askpass` (GTK3 version)  
 Optional: `seahorse` (GUI keyring manager)  
 
 Create an override for gnome-keyring-daemon.service, add `,ssh` to components:  
@@ -25,7 +25,7 @@ ExecStart=/usr/bin/gnome-keyring-daemon --foreground --components="pkcs11,secret
 
 Enable the services:  
 ```text
-systemctl --user enable gnome-keyring-daemon.service gcr-ssh-agent.service
+systemctl --user enable gnome-keyring-daemon.service
 ```
 
 Set up environment in `.profile` or `.xinitrc`:  
