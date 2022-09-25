@@ -1,7 +1,9 @@
 >Examples worked on openSUSE tumbleweed 2022.09.24, names and path might differ on other distributions.
 >lightdm was enabled when this was tested, manual PAM configuration is needed without DM
 
-see also: https://wiki.archlinux.org/title/GNOME/Keyring
+see also:  
+- https://wiki.archlinux.org/title/GNOME/Keyring
+- https://stackoverflow.com/a/45841963 (ssh-agent startup)
 
 Needed packages: `gnome-keyring`, `gcr-ssh-agent`, `gcr3-ssh-askpass` (GTK3 version)  
 Optional: `seahorse` (GUI keyring manager)  
