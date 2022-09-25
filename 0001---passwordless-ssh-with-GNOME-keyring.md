@@ -3,7 +3,7 @@
 
 see also:  
 - https://wiki.archlinux.org/title/GNOME/Keyring
-- https://stackoverflow.com/a/45841963 (ssh-agent startup)
+- https://rabexc.org/posts/pitfalls-of-ssh-agents
 
 Needed packages: `gnome-keyring`, `gcr-ssh-agent`, `gcr3-ssh-askpass` (GTK3 version)  
 Optional: `seahorse` (GUI keyring manager)  
