@@ -3,6 +3,7 @@
 
 see also:  
 - https://wiki.archlinux.org/title/GNOME/Keyring
+- https://github.com/capocasa/systemd-user-pam-ssh
 - https://wiki.archlinux.org/title/SSH_keys
 - https://wiki.archlinux.org/title/OpenSSH
 - https://rabexc.org/posts/pitfalls-of-ssh-agents
