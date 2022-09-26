@@ -3,6 +3,7 @@
 
 see also:  
 - https://wiki.archlinux.org/title/GNOME/Keyring
+- https://wiki.archlinux.org/title/SSH_keys
 - https://wiki.archlinux.org/title/OpenSSH
 - https://rabexc.org/posts/pitfalls-of-ssh-agents
 - https://rabexc.org/posts/using-ssh-agent
