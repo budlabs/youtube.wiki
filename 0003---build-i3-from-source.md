@@ -7,9 +7,6 @@ https://github.com/archlinux/svntogit-community/blob/packages/i3-wm/trunk/PKGBUI
 
 ### manual build and install
 
->it is strongly recommended to **UNINSTALL** any
->previously installed i3 packages
-
 #### build dependencies
 
 >NB openSUSE package names 
