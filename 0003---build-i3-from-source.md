@@ -24,7 +24,7 @@ https://github.com/archlinux/svntogit-community/blob/packages/i3-wm/trunk/PKGBUI
   - `libyajl-devel`
 
 ```text
-# zypper install meson libev-devel libxkbcommon-x11-devel pango-devel startup-notification-devel xcb-util-devel xcb-util-cursor-devel xcb-util-keysyms-devel xcb-util-wm-devel xcb-util-xrm-devel libyajl-devel
+# zypper install meson libev-devel libxkbcommon-x11-devel pango-devel startup-notification-devel xcb-util-devel xcb-util-cursor-devel xcb-util-keysyms-devel xcb-util-xrm-devel libyajl-devel xcb-util-wm-devel
 ```
 
 ```text
