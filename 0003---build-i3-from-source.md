@@ -31,6 +31,13 @@ https://github.com/archlinux/svntogit-community/blob/packages/i3-wm/trunk/PKGBUI
 ```text
 $ wget https://i3wm.org/downloads/i3-4.21.tar.xz
 $ tar xf i3-4.21.tar.xz
+
+# optional step verify signature
+$ wget https://i3wm.org/downloads/i3-4.21.tar.xz.asc
+$ tar xf i3-4.21.tar.xz
+$ gpg --recv-key  4E7160ED4AC8EE1D # stapelbergs public key
+$ gpg --verify i3-4.21.tar.xz.asc i3-4.21.tar.xz
+
 $ cd i3-4.21
 $ meson build            # setup ./build/ check dependencies
 $ ninja -C build         # compile
