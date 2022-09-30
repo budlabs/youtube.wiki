@@ -1,4 +1,5 @@
 https://i3wm.org/downloads/
+https://repology.org/project/i3/versions
 
 ### Arch first official  4.21 package
 https://archlinux.org/packages/community/x86_64/i3-wm/
