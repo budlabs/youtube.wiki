@@ -29,7 +29,7 @@ https://github.com/archlinux/svntogit-community/blob/packages/i3-wm/trunk/PKGBUI
 
 ```text
 $ wget https://i3wm.org/downloads/i3-4.21.tar.xz
-$ tar xfz i3-4.21.tar.xz
+$ tar xf i3-4.21.tar.xz
 $ cd i3-4.21
 $ meson build            # setup ./build/ check dependencies
 $ ninja -C build         # compile
