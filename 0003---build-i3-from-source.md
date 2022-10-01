@@ -1,4 +1,8 @@
-https://i3wm.org/downloads/
+shownotes for the video: **[build i3wm 4.21 from source](https://youtu.be/ufCavOBaLgw)**,
+(published 2022-09-30)   
+*[SECRET ASMR Ubuntu 22.10 version](https://youtu.be/_df90iPWp0s)*
+
+https://i3wm.org/downloads/  
 https://repology.org/project/i3/versions
 
 ### Arch first official  4.21 package
