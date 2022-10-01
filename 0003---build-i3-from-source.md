@@ -10,22 +10,14 @@ https://github.com/archlinux/svntogit-community/blob/packages/i3-wm/trunk/PKGBUI
 
 #### build dependencies
 
->NB openSUSE package names 
-
-  - `meson` (`ninja`)
-  - `libev-devel`
-  - `libxkbcommon-x11-devel`
-  - `pango-devel`
-  - `startup-notification-devel`
-  - `xcb-util-devel`
-  - `xcb-util-cursor-devel`
-  - `xcb-util-keysyms-devel`
-  - `xcb-util-wm-devel`
-  - `xcb-util-xrm-devel`
-  - `libyajl-devel`
-
+openSUSE (tumbleweed):  
 ```text
 # zypper install meson libev-devel libxkbcommon-x11-devel pango-devel startup-notification-devel xcb-util-devel xcb-util-cursor-devel xcb-util-keysyms-devel xcb-util-xrm-devel libyajl-devel xcb-util-wm-devel
+```
+
+Ubuntu (22.10 xubuntu):  
+```text
+# apt install meson libstartup-notification0-dev libxcb-xkb-dev libxcb-xinerama0-dev libxcb-randr0-dev libxcb-shape0-dev libxcb-util-dev libxcb-cursor-dev libxcb-keysyms1-dev libxcb-icccm4-dev libxcb-xrm-dev libxkbcommon-dev libxkbcommon-x11-dev libyajl-dev libpcre2-dev libcairo2-dev libpango1.0-dev libev-dev
 ```
 
 ```text
@@ -34,7 +26,6 @@ $ tar xf i3-4.21.tar.xz
 
 # optional step verify signature
 $ wget https://i3wm.org/downloads/i3-4.21.tar.xz.asc
-$ tar xf i3-4.21.tar.xz
 $ gpg --recv-key  4E7160ED4AC8EE1D # stapelbergs public key
 $ gpg --verify i3-4.21.tar.xz.asc i3-4.21.tar.xz
 
