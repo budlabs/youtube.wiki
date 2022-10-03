@@ -1,3 +1,4 @@
+https://github.com/i3/i3/issues/5184
 https://en.opensuse.org/Portal:Tumbleweed
 
 - [r/i3wm - Feeblenerd 7 years helping users transition to i3](https://www.reddit.com/r/i3wm/comments/xse6pb/feeblenerd_7_years_helping_users_transition_to_i3/)
