@@ -1,6 +1,12 @@
 [github-i3/issues: disabling tile-drag on title discussion](https://github.com/i3/i3/issues/5155)  
 [github-i3/issues: my title_click feature request](https://github.com/i3/i3/issues/5185)
 
+i3 config options:  
+
+```
+floating_modifier               Mod1
+focus_follows_mouse             no
+```
 
 https://i3wm.org/docs/userguide.html#mousebindings
 
