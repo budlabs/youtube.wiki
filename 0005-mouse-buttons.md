@@ -4,6 +4,10 @@
 
 https://i3wm.org/docs/userguide.html#mousebindings
 
+```
+bindsym [--release] [--border] [--whole-window] [--exclude-titlebar] [<Modifiers>+]button<n> command
+```
+
 - button1 = left
 - button2 = middle (click scrollwheel)
 - button3 = right
@@ -14,14 +18,25 @@ https://i3wm.org/docs/userguide.html#mousebindings
 - button8 = "back" button
 - button9 = "forward" button
 
-```
-bindsym [--release] [--border] [--whole-window] [--exclude-titlebar] [<Modifiers>+]button<n> command
-```
+
 
 ### close windows by middleclicking titlebar
 
 ```
 bindsym --release button2 kill
+```
+
+### disable tabswitch by scrollwheel
+
+```
+bindsym button4 nop
+bindsym button5 nop
+```
+
+### disable drag by titlebar (both tiled and floating)
+
+```
+bindsym button1 focus
 ```
 
 ## dirt-hack: remap buttons to keys
